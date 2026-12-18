@@ -206,8 +206,8 @@ export function OrdersPage({ cart }) {
                             </div>
 
                             <div className="product-actions">
-                                <a href="/tracking">
-                                    <button className="track-package-button button-secondary">
+                                <a href="./TrackingPage.jsx">
+                                    <button className="track-package-button button-secondary" onClick="../TrackingPage.jsx">
                                         Track package
                                     </button>
                                 </a>
